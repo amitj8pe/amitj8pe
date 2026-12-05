@@ -1,10 +1,38 @@
 # Amit Jadhav
 
-**Technology Leader | Applied AI & Agentic AI | Technical Product & Program Management**
+**Technology & Engineering Leader | Technical Product & Program Management | Applied AI & Agentic AI | Enterprise Platforms & SRE**
 
-San Francisco Bay Area, California
+San Francisco Bay Area, California · MBA · Master's in Engineering
 
-I bring 15+ years of technology experience across enterprise engineering, digital payments, platform reliability, SRE and technical product management, including more than a decade at Visa / CyberSource. My focus is translating AI capabilities into practical applications and enterprise solutions.
+## Executive profile
+
+Technology leader with 15+ years of experience across enterprise software engineering, digital payments, technical product and program management, platform modernization, reliability and strategic client experience, including more than a decade at Visa / CyberSource.
+
+I combine engineering people leadership, cross-functional program execution and product strategy with hands-on AI application development. My work spans translating customer needs into technical roadmaps, delivering resilient distributed platforms, establishing operational governance and bringing new capabilities from concept to production.
+
+## Selected career accomplishments
+
+| Area | Leadership and impact |
+| --- | --- |
+| Engineering leadership | Directly managed a 20+ engineer platform test and automation organization; led and coached a distributed team of 12+ across the US and India. |
+| Merchant experience | Partnered with product, engineering, SRE and client services to translate strategic merchant needs into monitoring, service visibility and platform improvement roadmaps. |
+| Platform resilience | Led multi-year high-availability and active-active transformation programs, coordinating failover validation, production readiness and transaction continuity. |
+| Infrastructure modernization | Led cross-functional execution to complete a challenging 18-month Tier 0 data-center migration, resolving dependencies and delivery blockers. |
+| Payment innovation | Directed global authorization-retry delivery, aligning processor-specific recovery behavior, duplicate-transaction safeguards, product requirements and rollout readiness. |
+| Operational excellence | Established incident review cadences, corrective-action accountability, executive communication and service-health monitoring across engineering and operational stakeholders. |
+| Product innovation | Conceptualized and launched a self-service test-execution platform; delivered customer-facing service-status capabilities and sponsored anomaly-detection and feature-toggle initiatives. |
+| Engineering automation | Introduced reusable automation frameworks and CI/CD orchestration, enabling nightly regression testing across a product suite. |
+
+## Career journey
+
+- **Visa / CyberSource — Senior Technical Product Manager and SRE / Client Experience Leader:** Enterprise-level technical programs, merchant transformation, payment acceptance, platform reliability and executive governance; cross-functional leadership through organizational change.
+- **Visa / CyberSource — Director, Platform Test Engineering & Automation:** Engineering people management, quality strategy, automation, data-center transformation and production readiness.
+- **Software Engineering & Technology Consulting:** Application engineering, test automation and process improvement for Bay Area organizations.
+- **Research Engineering & Technology Entrepreneurship:** Developed an air-traffic-controller decision simulation model, contributed to published research and co-founded an aviation technology venture.
+
+## Applied AI and intelligent operations
+
+My enterprise AI experience includes championing Claude and ChatGPT for engineering analysis and AI-assisted incident triage, exploring n8n workflow automation and supporting anomaly-detection initiatives. I am building on this foundation through hands-on development of LLM-powered applications, tool integration, live research and cloud deployment.
 
 ## Featured project — FoodPrice AI
 
@@ -50,11 +78,24 @@ This is a functional educational prototype, not a production marketplace. Publis
 | [FoodPrice AI](https://github.com/amitj8pe/AIAgentRepo/tree/main/FoodPriceAI) | Applied LLM integration, web research, API engineering and cloud deployment |
 | [Generative AI engineering labs](https://github.com/amitj8pe/genai) | Hands-on Python, LLM integration and agentic workflow experimentation |
 
-## Technical and leadership focus
+## Technical expertise
 
-- **Applied AI:** LLM integration, prompt engineering, tool calling; exploring LangGraph, RAG, MCP and AI observability.
-- **Engineering:** REST APIs, asynchronous processing, distributed systems, platform engineering and reliability.
-- **Enterprise leadership:** Technical product and program management, merchant acceptance, digital payments, SRE, incident governance and strategic client engagement.
+| Domain | Skills and platforms |
+| --- | --- |
+| Applied AI | OpenAI APIs, Claude, ChatGPT, prompt engineering, tool calling, AI-assisted incident triage, n8n; exploring LangChain, LangGraph, RAG, MCP and LangSmith |
+| Application engineering | Python, FastAPI, REST APIs, Pydantic, AsyncIO, GitHub, Docker and Render |
+| Platforms and infrastructure | Distributed systems, hybrid cloud, active-active architecture, high availability, disaster recovery and failover |
+| Observability and data | Prometheus, Grafana, Splunk, Datadog, Catchpoint, Kafka and ClickHouse |
+| Engineering delivery | CI/CD, Jenkins, Bamboo, test automation, SDLC quality, risk management and production readiness |
+| Product and program leadership | Technical roadmaps, prioritization, dependency management, executive communication, people leadership and strategic client engagement |
+| Payments and SRE | Merchant acceptance, authorization recovery, incident management, RCA, SLAs/SLOs and operational governance |
+
+## Education and professional development
+
+- MBA
+- Master's degree in Engineering
+- Product and program management certifications
+- Product School lifetime member
 
 ## Next areas of exploration
 
