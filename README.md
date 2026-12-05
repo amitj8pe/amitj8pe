@@ -1,12 +1,12 @@
 # Amit Jadhav
 
-**Technology & Engineering Leader | Technical Product & Program Management | Applied AI & Agentic AI | Enterprise Platforms & SRE**
+**Technology & Engineering Leader | Technical Product & Program Management | Applied AI & Agentic AI | Enterprise Platforms & SRE | Strategic Client Engagement & Customer Success**
 
 San Francisco Bay Area, California · MBA · Master's in Engineering
 
 ## Executive profile
 
-Technology leader with 15+ years of experience across enterprise software engineering, digital payments, technical product and program management, platform modernization, reliability and strategic client experience, including more than a decade at Visa / CyberSource.
+Technology leader with 15+ years of experience across enterprise software engineering, digital payments, technical product and program management, platform modernization, reliability, strategic client engagement and customer success, including more than a decade at Visa / CyberSource.
 
 I combine engineering people leadership, cross-functional program execution and product strategy with hands-on AI application development. My work spans translating customer needs into technical roadmaps, delivering resilient distributed platforms, establishing operational governance and bringing new capabilities from concept to production.
 
@@ -22,6 +22,20 @@ I combine engineering people leadership, cross-functional program execution and 
 | Operational excellence | Established incident review cadences, corrective-action accountability, executive communication and service-health monitoring across engineering and operational stakeholders. |
 | Product innovation | Conceptualized and launched a self-service test-execution platform; delivered customer-facing service-status capabilities and sponsored anomaly-detection and feature-toggle initiatives. |
 | Engineering automation | Introduced reusable automation frameworks and CI/CD orchestration, enabling nightly regression testing across a product suite. |
+
+## Strategic client engagement & customer success
+
+I partner with strategic enterprise merchants and financial institutions to understand business-critical payment and operational challenges, translate customer feedback into product and engineering priorities, and drive delivery of solutions that improve service visibility, reliability and the customer experience. My approach connects executive stakeholder engagement with technical discovery, roadmap alignment, adoption and measurable customer outcomes.
+
+### Selected customer success stories
+
+- **Strategic retail merchant transformation:** Led cross-functional collaboration across SRE, platform engineering and client teams to address recurring operational concerns. Established transaction-level monitoring, regular executive service reviews and structured incident follow-through. These improvements contributed to an approximately 80% reduction in client-initiated operational calls.
+- **Financial services client engagement:** Worked directly with strategic banking and payment stakeholders to understand transaction visibility, service reliability and incident response needs. Translated client feedback and transaction data into prioritized monitoring and platform improvement workstreams, aligning Product, Engineering, SRE and Client Services on delivery and remediation ownership.
+- **Premium client monitoring and adoption at scale:** Partnered with global engineering and operations teams to roll out merchant-level alerts and service-health dashboards across 33 major clients, improving visibility into payment performance and supporting proactive operational engagement.
+- **Customer-facing service transparency:** Delivered a self-service service-status product that enabled customers to access platform health and incident updates, complementing structured client communications and executive service reviews.
+- **Merchant revenue protection and payment continuity:** Directed global authorization-retry delivery, aligning processor-specific recovery behavior, duplicate-transaction safeguards and rollout readiness to address merchant payment continuity and revenue-protection needs.
+
+**Customer success capabilities:** Strategic account engagement · Executive stakeholder communication · Technical discovery · Voice of the customer · Customer onboarding and adoption · Product roadmap alignment · Service health and reliability · Escalation management · Cross-functional delivery · Outcome measurement
 
 ## Career journey
 
@@ -88,6 +102,7 @@ This is a functional educational prototype, not a production marketplace. Publis
 | Observability and data | Prometheus, Grafana, Splunk, Datadog, Catchpoint, Kafka and ClickHouse |
 | Engineering delivery | CI/CD, Jenkins, Bamboo, test automation, SDLC quality, risk management and production readiness |
 | Product and program leadership | Technical roadmaps, prioritization, dependency management, executive communication, people leadership and strategic client engagement |
+| Strategic client engagement and customer success | Executive service reviews, technical discovery, customer onboarding, product adoption, client escalation, service visibility and customer outcome measurement |
 | Payments and SRE | Merchant acceptance, authorization recovery, incident management, RCA, SLAs/SLOs and operational governance |
 
 ## Education and professional development
